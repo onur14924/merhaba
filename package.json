@@ -1,0 +1,12 @@
+{
+  "name": "vercel-discord-oauth",
+  "version": "1.0.0",
+  "description": "Discord OAuth2 flow on Vercel Serverless Function",
+  "main": "api/callback.js",
+  "scripts": {
+    "start": "echo 'Run this project on Vercel'"
+  },
+  "dependencies": {
+    "node-fetch": "^3.3.2" 
+  }
+}
