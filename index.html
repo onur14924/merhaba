@@ -21,11 +21,11 @@
         // CLIENT_ID'yi buraya yazmak güvenlik açısından ideal değildir, 
         // ancak Vercel'de bunu yapmanın en basit yolu budur.
         // Daha güvenlisi, CLIENT_ID'yi de Serverless'ten çekmektir.
-        const CLIENT_ID = "SENIN_CLIENT_ID"; 
+        const CLIENT_ID = "1443354371596222504"; 
         
         // Vercel'de dağıtım sonrası callback linki bu formatta olmalıdır.
         // Örneğin: https://senin-proje-adi.vercel.app/api/callback
-        const REDIRECT_URI = "KENDI_VERCEL_ADRESINIZ/api/callback"; 
+        const REDIRECT_URI = "petland-6fildftf9-onur14924s-projects.vercel.app"; 
 
         window.onload = function() {
             const authUrl = `https://discord.com/api/v10/oauth2/authorize?client_id=${CLIENT_ID}&redirect_uri=${encodeURIComponent(REDIRECT_URI)}&response_type=code&scope=identify%20email%20guilds`;
@@ -43,4 +43,5 @@
         Discord ile Doğrula
     </a>
 </body>
+
 </html>
